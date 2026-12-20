@@ -27,6 +27,8 @@ The three approaches will be compared on the same held-out test set:
 
 ## Camera view
 
-![View from the camera](docs/images/camera-view.png)
+![View from the camera](vlcsnap-2026-12-18-15h44m11s781.png)
 
 *View from the chosen camera position. The pink tint is expected: the camera has no IR-cut filter, so it can see in the dark using its IR LEDs, but daylight infrared shifts the colors.*
+
+Setup details: [SETUP.md](SETUP.md)
